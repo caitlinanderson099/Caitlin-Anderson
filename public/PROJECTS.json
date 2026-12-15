@@ -1,5 +1,23 @@
 [
 
+    {
+        "_id": "christmascounter",
+        "project_name": "Christmas Countdown — Festive Design 🎄",
+        "project_type": "Graphic Design",
+        "date": "2026",
+        "short_description": "This was DIY creation",
+        "extended_description": "<p>A festive countdown poster created in Canva to build excitement and anticipation for the upcoming Christmas break at work. The design features playful Christmas illustrations, including Santa, reindeer, snowy trees and seasonal decorations, paired with bold typography and a vibrant green colour palette.</p><br><p>I wanted to create something fun, cheerful and interactive that would bring a little Christmas spirit into the workplace. A key feature of the design is the detachable numbers, allowing the countdown to be updated each day as Christmas break gets closer. This adds a hands-on element to the poster, making it more engaging and giving everyone something to look forward to.</p>"
+        ,
+        "project_images": [
+            "/project-img/christmas-counter1.png",
+            "/project-img/christmas-counter2.png",
+            "/project-img/christmas-counter3.png"
+        ],
+        "skills_used": "Creative Design | Graphic Design | Canva",
+        "is_featured": true,
+        "is_favourite": false
+    },
+
      {
         "_id": "petalsposter",
         "project_name": "Petals & Poise",
@@ -48,7 +66,7 @@
         "skills_used": "VSCode | HTML | CSS | Javascript | GitHub | React",
         "link": "https://www.robertsonplumbing.nz/",
         "is_featured": true,
-        "is_favourite": false
+        "is_favourite": true
     },
     {
         "_id": "dreamynotesmusicplayer",
